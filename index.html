@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Registration | Version 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="intro">
+      <span class="eyebrow">STUDENT SERVICES</span>
+      <h1>Exam Registration</h1>
+      <p>Complete the form below to register for your examination.</p>
+      <div class="info-card">
+        <strong>Before you submit</strong>
+        <span>Enter accurate student details and check your exam date.</span>
+      </div>
+    </section>
+
+    <section class="form-card">
+      <div class="form-heading">
+        <div>
+          <span class="eyebrow">VERSION 2</span>
+          <h2>Student details</h2>
+        </div>
+        <span class="required-note">* Required fields</span>
+      </div>
+
+      <form id="examForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Full Name <b>*</b></label>
+            <input id="name" name="name" type="text" placeholder="e.g. Ahmed Mohamed Ali" required>
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="field">
+            <label for="studentId">Student ID <b>*</b></label>
+            <input id="studentId" name="studentId" type="text" placeholder="e.g. STU2026125" required>
+            <small class="error" id="studentIdError"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address <b>*</b></label>
+            <input id="email" name="email" type="email" placeholder="student@example.com" required>
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number <b>*</b></label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10 digits" required>
+            <small class="error" id="phoneError"></small>
+          </div>
+
+          <div class="field">
+            <label for="gender">Gender <b>*</b></label>
+            <select id="gender" name="gender" required>
+              <option value="">Select gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+            <small class="error" id="genderError"></small>
+          </div>
+
+          <div class="field">
+            <label for="department">Department <b>*</b></label>
+            <select id="department" name="department" required>
+              <option value="">Select department</option>
+              <option>Information Technology</option>
+              <option>Computer Science</option>
+              <option>Business Administration</option>
+              <option>Accounting</option>
+            </select>
+            <small class="error" id="departmentError"></small>
+          </div>
+
+          <div class="field">
+            <label for="course">Course Name <b>*</b></label>
+            <input id="course" name="course" type="text" placeholder="Enter course name" required>
+            <small class="error" id="courseError"></small>
+          </div>
+
+          <div class="field">
+            <label for="examDate">Exam Date <b>*</b></label>
+            <input id="examDate" name="examDate" type="date" required>
+            <small class="error" id="examDateError"></small>
+          </div>
+
+          <div class="field">
+            <label for="password">Password <b>*</b></label>
+            <input id="password" name="password" type="password" placeholder="At least 8 characters" required>
+            <small class="error" id="passwordError"></small>
+          </div>
+
+          <div class="field">
+            <label for="confirmPassword">Confirm Password <b>*</b></label>
+            <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Enter password again" required>
+            <small class="error" id="confirmPasswordError"></small>
+          </div>
+        </div>
+
+        <div class="terms">
+          <input id="terms" name="terms" type="checkbox">
+          <label for="terms">I agree to the Terms and Conditions. <b>*</b></label>
+        </div>
+        <small class="error" id="termsError"></small>
+
+        <button type="submit">Submit Registration <span aria-hidden="true">→</span></button>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <footer>Exam Registration Form · Student Services</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
